@@ -6,7 +6,16 @@ __pycache__/
 # C extensions
 *.so
 
-media/images/2026/
+# 업로드된 미디어(기본 이미지만 커밋)
+media/images/20*/
+media/blog_image/20*/
+media/intruder_image/
+
+# collectstatic 결과물
+/static/
+
+# 로컬 자격증명 (관리자 비밀번호, 토큰)
+.local-credentials
 
 # Distribution / packaging
 .Python

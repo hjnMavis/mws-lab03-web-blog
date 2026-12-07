@@ -61,3 +61,9 @@ h1, h2, h3, h4 {
 .intruder-image-list {
     object-fit: cover;
 }
+
+.blog-image-list {
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+}
