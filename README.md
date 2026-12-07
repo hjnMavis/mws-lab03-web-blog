@@ -8,7 +8,7 @@
 | 제출 항목 | URL |
 |---|---|
 | GitHub | https://github.com/hjnMavis/mws-lab03-web-blog |
-| PythonAnywhere | https://hjnMavis.pythonanywhere.com (배포 예정) |
+| PythonAnywhere | https://jun92.pythonanywhere.com (배포 완료, API: https://jun92.pythonanywhere.com/api_root/Post/) |
 
 <br>
 
